@@ -156,9 +156,6 @@ The simulations demonstrate several important security concepts:
 
 # Interactive Dashboard
 
-<img width="1704" height="722" alt="networkx" src="https://github.com/user-attachments/assets/9bf50ada-7c7b-4605-822e-fdda34a0e7af" />
-
-
 The dashboard provides:
 
 * real-time propagation visualization,
@@ -177,9 +174,6 @@ Features include:
 
 # Propagation Analytics
 
-<img width="1730" height="826" alt="curve" src="https://github.com/user-attachments/assets/2cf35435-5e56-451f-9cb2-ae4ad2d87017" />
-
-
 The propagation engine tracks:
 
 * outbreak growth over time,
@@ -192,9 +186,6 @@ These analytics help evaluate how different architectures respond under adversar
 ---
 
 # Automated Security Reporting
-
-<img width="1016" height="835" alt="report_review" src="https://github.com/user-attachments/assets/cf6138bb-e9f9-4f37-b5af-e4f408eb41cf" />
-
 
 LambdaShield generates structured security assessment reports including:
 
